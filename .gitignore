@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+merged.xlsx
+cleaned.xlsx
+report.xlsx
+demo_data/*.xlsx
+.venv/
